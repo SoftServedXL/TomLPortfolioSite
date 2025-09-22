@@ -1,0 +1,17 @@
+.coin{
+ width: 250px;
+ height: 250px;
+ background-color: gold;
+ border: 1px solid black;
+ border-radius: 50%;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ font-weight: bold;
+ font-size: 50px;
+}
+
+body{
+    background-color: beige;
+    color: black;
+}
